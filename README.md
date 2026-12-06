@@ -1,5 +1,5 @@
 
-# Hi, I'm Nafiseh Zanjani
+# Hi, I'm Nafiseh
 
 **M.Sc. Artificial Intelligence Student | Electrical & Control Engineer**
 
